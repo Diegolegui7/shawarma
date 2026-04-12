@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuza La Muza - El Arte del Sabor Egipcio</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Trebuchet MS', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 3px solid #f1c40f;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: 5px;
+            color: #ffffff;
+            text-shadow: 2px 2px #f1c40f;
+        }
+
+        .subtitle {
+            font-style: italic;
+            font-size: 1.2rem;
+            color: #f1c40f;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        section { margin-bottom: 30px; }
+
+        h2 {
+            font-size: 1.8rem;
+            border-bottom: 2px solid #ffffff;
+            display: inline-block;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            align-items: baseline;
+        }
+
+        .dots {
+            flex: 1;
+            border-bottom: 1px dotted #555;
+            margin: 0 10px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #f1c40f;
+            min-width: 70px;
+            text-align: right;
+        }
+
+        .combo-box {
+            grid-column: 1 / -1;
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px dashed #f1c40f;
+        }
+
+        @media (max-width: 768px) {
+            .container { grid-template-columns: 1fr; }
+            h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>KUZA LA MUZA</h1>
+    <div class="subtitle">El Arte del Sabor Egipcio</div>
+</header>
+
+<div class="container">
+    
+    <div class="combo-box">
+        <h2>Combos</h2>
+        <div class="menu-item"><span>Combo Shawarma</span><div class="dots"></div><span class="price">$19.000</span></div>
+        <div class="menu-item"><span>Combo Shawarma XL</span><div class="dots"></div><span class="price">$21.000</span></div>
+        <div class="menu-item"><span>Combo Falafel</span><div class="dots"></div><span class="price">$17.000</span></div>
+        <div class="menu-item"><span>Combo Fatay</span><div class="dots"></div><span class="price">$15.000</span></div>
+    </div>
+
+    <section>
+        <h2>Comida</h2>
+        <div class="menu-item"><span>Shawarma (Lomo, Pollo, Mixto)</span><div class="dots"></div><span class="price">$14.900</span></div>
+        <div class="menu-item"><span>Shawarma XL</span><div class="dots"></div><span class="price">$17.000</span></div>
+        <div class="menu-item"><span>Shawarma Falafel</span><div class="dots"></div><span class="price">$10.000</span></div>
+        <div class="menu-item"><span>Fatayer Carne o Pollo</span><div class="dots"></div><span class="price">$1.500</span></div>
+        <div class="menu-item"><span>Fatayer Verdura, Queso, Papa</span><div class="dots"></div><span class="price">$1.500</span></div>
+        <div class="menu-item"><span>Papas Fritas</span><div class="dots"></div><span class="price">$9.000</span></div>
+        <div class="menu-item"><span>Hummus</span><div class="dots"></div><span class="price">$6.500</span></div>
+    </section>
+
+    <section>
+        <h2>Dulces</h2>
+        <div class="menu-item"><span>Baklava (Nuez / Nutella / Datiles)</span><div class="dots"></div><span class="price">$6.500</span></div>
+        <div class="menu-item"><span>Hariza</span><div class="dots"></div><span class="price">$6.500</span></div>
+        
+        <h2 style="margin-top: 40px;">Bebidas</h2>
+        <div class="menu-item"><span>Lata Línea Pepsi</span><div class="dots"></div><span class="price">$3.000</span></div>
+        <div class="menu-item"><span>Cervezas</span><div class="dots"></div><span class="price">$6.000</span></div>
+        <div class="menu-item"><span>Latón Cerveza</span><div class="dots"></div><span class="price">$7.000</span></div>
+        <div class="menu-item"><span>Agua Saborizada</span><div class="dots"></div><span class="price">$5.000</span></div>
+    </section>
+
+</div>
+
+<footer style="text-align: center; padding: 20px; color: #555;">
+    <p>* Consultar por Shawarma sin vegetales</p>
+</footer>
+
+</body>
+</html>
